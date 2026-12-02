@@ -155,3 +155,35 @@ console.log(name1.indexOf("om"));
 // 5. print the first element's index.
 
 // # 6
+
+// Create an array where one element is repeated 3 times. Use lastIndexOf() to find the last occurrence of that element.
+// Create ["X", "Y", "Z", "Y", "X"]. Print the last index of "Y" and "X".
+// Create an array of 5 numbers with one number repeated. Find its last index using lastIndexOf().
+// How is lastIndexOf() different from indexOf()?
+// When would you prefer lastIndexOf() over indexOf()?
+
+// 1.
+
+let array8 = [1,3,5,3,2,6,3];
+console.log(array8.lastIndexOf(3));
+
+// 2.
+
+let array9 = ["X", "Y", "Z", "Y", "X"];
+console.log(array9.lastIndexOf("X"));
+console.log(array9.lastIndexOf("Y"));
+
+// 3.
+
+let array10 = [1,3,5,3,2,6,3];
+console.log(array10.lastIndexOf(3));
+
+// 4.
+
+// indexOf gives the first elements index number,
+// and lastIndexOf gives the elements last index number.
+
+// 5.
+
+// when i want element's first index number at that time i used indexOf.
+// and when i want element's last index number at that time i used lastIndexOf.
