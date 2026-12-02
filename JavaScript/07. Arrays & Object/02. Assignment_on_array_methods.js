@@ -302,3 +302,41 @@ console.log(num02);
 // 5.
 
 // No sort just arrange the elements as it can do it not create a new array.
+
+
+// # 10.
+
+// Convert an array of 4 programming languages into a string separated by " | ".
+// Create ["HTML", "CSS", "JavaScript"]. Join them with " - " and print the string.
+// Create an array of 3 of your favorite subjects and join them using " / ".
+// What happens if you do not pass any separator to join()?
+// What does join() return – an array or a string?
+
+
+// 1.
+
+var subjects22 = ["HTML", "CSS", "JavaScript", "Java"];
+var s = subjects22.join("|");
+console.log(s);
+
+// 2.
+
+var subjects01 = ["HTML", "CSS", "JavaScript"];
+var s1 = subjects01.join("-");
+console.log(s1);
+
+// 3.
+
+var favoriteSubject = ["Maths", "Science", "Physics"];
+var fs = favoriteSubject.join("/");
+console.log(fs);
+
+// 4.
+
+var sg = [1,2,3,4];
+var sp = sg.join();
+console.log(sp); // only removes the brackets.
+
+// 5.
+
+// In JS join() return a string.
