@@ -267,3 +267,38 @@ console.log(city01);
 
 // in JS in place means modify the same array do not create new array for reverse.
 
+
+// # 9.
+
+// Sort an array of 5 student names alphabetically and print the result.
+// Create an array ["Dog", "Cat", "Elephant", "Ant"] and sort it. Print the sorted array.
+// Create the array [40, 100, 5, 25] and sort it. Print the result.
+// Why does sort() give an incorrect order for the numbers [40, 100, 5, 25]?
+// Does sort() change the original array?
+
+
+// 1.
+
+let student01 = ["om", "raju", "jay"];
+student01.sort();
+console.log(student01);
+
+// 2.
+
+let animal =  ["Dog", "Cat", "Elephant", "Ant"];
+animal.sort();
+console.log(animal);
+
+// 3.
+
+let num02 = [40, 100, 5, 25];
+num02.sort();
+console.log(num02);
+
+// 4.
+
+// because in JS sort convert the number to string that's why it gives the wrong number.
+
+// 5.
+
+// No sort just arrange the elements as it can do it not create a new array.
