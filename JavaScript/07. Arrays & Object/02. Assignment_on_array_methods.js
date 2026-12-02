@@ -229,3 +229,41 @@ let name10 = "JavaScript";
 
 console.log(name10.includes("Java")); // true
 console.log(name10.includes("Python")); // false
+
+
+// # 8.
+
+// Create an array of 5 numbers and reverse it. Print the array before and after reversing.
+// Create ["A", "B", "C", "D"]. Reverse the array and print the result.
+// Create an array of 4 city names, reverse it, and print the final array.
+// Does reverse() create a new array or modify the original one?
+// What is the meaning of “in-place” when we say reverse() works in-place?
+
+
+// 1.
+
+let array11 = [1,2,3,4,5];
+console.log(array11);
+array11.reverse();
+console.log(array11);
+
+// 2.
+
+let array12 = ["A", "B", "C", "D"];
+array12.reverse();
+console.log(array12);
+
+// 3.
+
+let city01 = ["surat", "ahemdabad", "kalol"];
+city01.reverse();
+console.log(city01);
+
+// 4.
+
+// Yes reverse is only modify the array not to give new array.
+
+// 5. 
+
+// in JS in place means modify the same array do not create new array for reverse.
+
