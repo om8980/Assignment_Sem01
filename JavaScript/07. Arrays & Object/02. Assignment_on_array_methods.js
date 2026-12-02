@@ -187,3 +187,45 @@ console.log(array10.lastIndexOf(3));
 
 // when i want element's first index number at that time i used indexOf.
 // and when i want element's last index number at that time i used lastIndexOf.
+
+
+// # 7
+
+// Create an array of your friends’ names. Check whether a particular name is present using includes() and print a suitable message.
+// Create an array of numbers [11, 22, 33, 44]. Check if 33 and 55 are present using includes().
+// Create an array of 4 subjects. Use includes() to check for one subject that exists and one that does not.
+// What does includes() return?
+// Does includes() work the same way for both numbers and strings?
+
+
+// 1.
+
+let name = ["om", "raju", "jay"];
+console.log(name.includes("om"));  // true
+
+// 2.
+
+let number12 = [11, 22, 33, 44];
+console.log(number12.includes(33));  // true
+console.log(number12.includes(55));  // false
+
+// 3.
+
+let subjects = ["Maths", "Science", "English", "Physics"];
+console.log(subjects.includes("Maths"));
+
+// 4.
+
+// so includes returns boolean values, if element is present in the array answer given is true.
+// but element is not in the array element given is false.
+
+// 5.
+
+// No JS do not work same for string and number.
+
+// Example :
+
+let name10 = "JavaScript";
+
+console.log(name10.includes("Java")); // true
+console.log(name10.includes("Python")); // false
