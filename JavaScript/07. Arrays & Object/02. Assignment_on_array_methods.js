@@ -486,3 +486,45 @@ console.log(sub.toString());
 // 5.
 
 // separator => ","
+
+
+// # 15.
+
+// Create an array of 6 numbers and fill the entire array with the value 10.
+// Create [1, 2, 3, 4, 5] and fill it with 0. Print the result.
+// Create an array of 4 elements and fill it with the string "Hello".
+// Does fill() change the original array?
+// Can fill() change only a part of the array?
+
+
+// 1.
+
+var arrA = [1, 2, 3, 4];
+arrA.fill(10);
+console.log(arrA);
+
+// 2.
+
+var arrB = [1, 2, 3, 4];
+arrB.fill(0);
+console.log(arrB); // [0, 0, 0, 0]
+
+// 3.
+
+var arrC = [1, 2, 3, 4];
+arrC.fill("Hello");
+console.log(arrC);
+
+// 4.
+
+// Yes the fill is change the original array.
+
+// 5.
+
+// Yes let me show you examples.
+
+var arrD = [1, 2, 3, 4];
+arrD.fill(0,0,2);
+console.log(arrD);
+
+// Thnks!
