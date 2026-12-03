@@ -340,3 +340,39 @@ console.log(sp); // only removes the brackets.
 // 5.
 
 // In JS join() return a string.
+
+
+// # 11.
+
+// Create two arrays of numbers and combine them using concat(). Print the new array and both original arrays.
+// Create arr1 = [1, 2] and arr2 = [3, 4]. Use concat() and print the result.
+// Create three small arrays and combine all of them using a single concat() call.
+// Does concat() change the original arrays?
+// Can you combine more than two arrays using one concat() call?
+
+// 1.
+
+let num001 = [1,2];
+let num002 = [3,4];
+console.log(num001.concat(num002));
+
+// 2.
+
+let num0001 = [1,2];
+let num0002 = [3,4];
+console.log(num0001.concat(num0002));
+
+// 3. IMP
+
+let num0011 = [1,2];
+let num0022 = [3,4];
+let num003 = ["om", "raju", "jay"]
+console.log(num0011.concat(num0022).concat(num003));
+
+// 4.
+
+// No in JS concat do not change the array it creates a new array.
+
+// 5.
+
+// Yes yopu can also combine the multiple arrays in one single line.
