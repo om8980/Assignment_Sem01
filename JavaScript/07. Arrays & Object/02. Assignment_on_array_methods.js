@@ -416,3 +416,73 @@ console.log(k1);
 
 // if you omit the second argument in slice(), it copies elements frome starting to go last index.
 
+
+// # 13.
+
+// Start with ["Jenil", "Mahir", "Arjun"]. Use splice() to insert "Krishna" between Jenil and Mahir.
+// Create [10, 20, 30, 40, 50]. Remove two elements starting from index 1 and insert a new number at that position. Print the final array.
+// Create [100, 200, 300]. Use splice() to replace 200 with 250 and print the array.
+// What is the main difference between slice() and splice()?
+// Does splice() change the original array?
+
+
+// 1.
+
+let nameA = ["Jenil", "Mahir", "Arjun"];
+nameA.splice(1,0,"Krishna");
+console.log(nameA);
+
+// 2.
+
+let nameB = [10, 20, 30, 40, 50];
+nameB.splice(1,2,22);
+console.log(nameB);
+
+// 3.
+
+let nameC = [100,200,300];
+nameC.splice(1,1,250);
+console.log(nameC);
+
+// 4.
+
+// slice bassically extract elements from index.
+// & the splice bassically remove and add both work are doing in one time.
+
+// 5.
+
+// Yes splice the original array.
+
+
+// # 14.
+
+// Convert an array of your 4 favorite movies into a string using toString() and print it.
+// Create [1, 2, 3, 4] and convert it to a string using toString(). Print the result.
+// Create an array of 3 subject names and convert it using toString().
+// How is toString() different from join()?
+// What separator does toString() use by default?
+
+
+// 1.
+
+let movies = ["dhol", "ironman", "marvel", "one"];
+console.log(movies.toString())
+
+// 2.
+
+let num00 = [1,2,3,4];
+console.log(num00.toString());
+
+// 3.
+
+let sub = ["Maths", "HTML", "CSS"];
+console.log(sub.toString());
+
+// 4.
+
+// toString have default separator ",".
+// but join need a separator from them that point is different.
+
+// 5.
+
+// separator => ","
