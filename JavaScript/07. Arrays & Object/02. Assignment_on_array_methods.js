@@ -376,3 +376,43 @@ console.log(num0011.concat(num0022).concat(num003));
 // 5.
 
 // Yes yopu can also combine the multiple arrays in one single line.
+
+
+// # 12.
+
+// From the array [5, 10, 15, 20, 25, 30], extract elements from index 2 to 5 using slice().
+// Create [10, 20, 30, 40, 50]. Use slice(1, 4) and print both the new array and the original array.
+// Create an array of 6 numbers. Extract the first 3 elements using slice() and print them.
+// Does slice() modify the original array?
+// What happens if you omit the second argument in slice()?
+
+
+// 1.
+
+let f1 = [5, 10, 15, 20, 25, 30];
+let f2 = f.slice(2,5);
+console.log(f2);
+console.log(f1);
+
+// 2.
+
+let h1 = [10, 20, 30, 40, 50];
+let h2 = h1.slice(1,4);
+console.log(h1);
+console.log(h2);
+
+// 3.
+
+let k = [1,2,3,4,5,6];
+let k1 = k.slice(0,4);
+console.log(k);
+console.log(k1);
+
+// 4.
+
+// No slice do not modify the array. it just get a part of the array, based on requirment.
+
+// 5.
+
+// if you omit the second argument in slice(), it copies elements frome starting to go last index.
+
