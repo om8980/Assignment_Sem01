@@ -52,3 +52,94 @@
 </html>
 
 ```
+
+--
+
+```js
+
+// 1.
+
+const p = document.getElementById("para");
+const b = document.getElementById("btn");
+let c = 0
+let count = 0
+
+
+p.innerHTML = "Hello World"
+
+
+b.addEventListener("click", function(){
+
+    if(count>=5) {
+        p.innerHTML = "Blocked";
+        return
+    }
+
+    if (c==0) {
+        p.innerHTML = "Text is Successfully Show";
+        c=1;
+    }
+    else{
+        p.innerHTML = "Hello World";
+        c=0
+    }
+    count++
+})
+
+
+// 2.
+
+let heading = document.getElementById("heading");
+let btn1 = document.getElementById("btn1");
+
+btn1.addEventListener("click", function() {
+    heading.style.backgroundColor = "red";
+    heading.style.color = "yellow";
+    heading.style.fontSize = "30px";
+})
+
+
+// 3.
+
+// already written in question no.1
+
+// 4.
+
+let text = document.getElementById("text");
+let count01 = document.getElementById("count01")
+
+text.addEventListener("input", function(){
+
+    let a = text.value.length;
+
+    count01.innerHTML = "Characters: " + a;
+
+    if(a>=4){
+        count01.innerHTML = "Blocked";
+        count01.style.color = "red";
+    }
+    else{
+        count01.style.color = "black"
+    }
+
+})
+
+
+// 5. Imp
+
+let sub = document.getElementById("submit");
+let form = document.getElementById("myForm");
+let message = document.getElementById("message");
+
+form.addEventListener("submit", function(){
+
+    event.preventDefault(); // Stop the Relode Page
+
+    let name = sub.value;
+
+    message.innerHTML = "Thank You! " + name;
+
+    sub.value = "";
+})
+
+```
