@@ -99,4 +99,151 @@
 </body>
 </html>
 
+```js
+
+// 1.
+
+const p = document.getElementById("para");
+const b = document.getElementById("btn");
+let c = 0
+let count = 0
+
+
+p.innerHTML = "Hello World"
+
+
+b.addEventListener("click", function(){
+
+    if(count>=5) {
+        p.innerHTML = "Blocked";
+        return
+    }
+
+    if (c==0) {
+        p.innerHTML = "Text is Successfully Show";
+        c=1;
+    }
+    else{
+        p.innerHTML = "Hello World";
+        c=0
+    }
+    count++
+})
+
+
+// 2.
+
+let heading = document.getElementById("heading");
+let btn1 = document.getElementById("btn1");
+
+btn1.addEventListener("click", function() {
+    heading.style.backgroundColor = "red";
+    heading.style.color = "yellow";
+    heading.style.fontSize = "30px";
+})
+
+
+// 3.
+
+// already written in question no.1
+
+// 4.
+
+let text = document.getElementById("text");
+let count01 = document.getElementById("count01")
+
+text.addEventListener("input", function(){
+
+    let a = text.value.length;
+
+    count01.innerHTML = "Characters: " + a;
+
+    if(a>=4){
+        count01.innerHTML = "Blocked";
+        count01.style.color = "red";
+    }
+    else{
+        count01.style.color = "black"
+    }
+
+})
+
+
+// 5. Imp
+
+let sub = document.getElementById("submit");
+let form = document.getElementById("myForm");
+let message = document.getElementById("message");
+
+form.addEventListener("submit", function(){
+
+    event.preventDefault(); // Stop the Relode Page
+
+    let name = sub.value;
+
+    message.innerHTML = "Thank You! " + name;
+
+    sub.value = "";
+})
+
+
+// // 6. In The  Class
+
+// let box = document.getElementById("box");
+
+// box.addEventListener("keydown", function(event){
+
+// })
+
+
+// 7.
+
+let number = document.getElementById("num");
+let button1 = document.getElementById("plus");
+let button2 = document.getElementById("minus");
+let alert = document.getElementById("alertbtn");
+
+
+let i = 0
+
+button1.addEventListener("click", function(){
+    i++
+    number.innerHTML = i;
+    if(i>=0){
+    alert.style.backgroundColor = "green";
+    }
+    else{
+    alert.style.backgroundColor = "red";
+    }
+})
+
+button2.addEventListener("click", function(){
+    i--
+    number.innerHTML = i;
+    if(number.innerHTML>=0){
+    alert.style.backgroundColor = "green";
+    }
+    else{
+        alert.style.backgroundColor = "red";
+    }
+})
+
+// 9.
+
+let mode = document.getElementById("dark");
+let whole = document.body;
+let counta = 0
+
+mode.addEventListener("click", function(){
+    if(mode.innerHTML === "Dark"){
+        whole.style.backgroundColor = "black";
+        whole.style.borderColor = "red"
+        mode.innerHTML = "Light";
+    }
+    else{
+        whole.style.backgroundColor = "white";
+        mode.innerHTML = "Dark";
+    }
+})
+
 ```
