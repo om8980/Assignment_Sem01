@@ -7,6 +7,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <script src="script.js" defer></script>
+    
+    <style>
+
+        #box{
+            border: 2px solid black;
+            height: 30px;
+            width: 120px;
+        }
+
+        #num{
+            border: 2px solid black;
+            height: 30px;
+            width: 30px;
+        }
+
+        #alertbtn{
+            border: 2px solid black;
+            height: 20px;
+            width: 20px;
+            border-radius: 50px;
+        }
+
+        #dark{
+            border: 2px solid black;
+            height: 30px;
+            width: 80px;
+            border-radius: 10px;
+        }
+
+    </style>
+
+
 </head>
 <body>
 
