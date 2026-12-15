@@ -186,3 +186,141 @@ print(len(numbers)) # 0
 # [1, 2, 5, 8]
 # [8, 5, 2, 1]
 # [1, 8, 2, 5]
+
+
+# Q.26 & 27
+
+numbers = [12, 25, 38, 45, 50, 63]
+
+num = int(input("Number :"))
+
+if num in numbers:
+    print(num, "is present in the list.")
+else:
+    print(num, "is not present in the list.")
+
+
+# Q.28
+
+num1 = input("Name1 : ")
+num2 = input("Name2 : ")
+
+fullname = num1 + " " + num2
+print("Full Name : ", fullname)
+
+
+# Q.29
+
+first = [10, 20, 30]
+second = [40, 50, 60]
+
+combinelist = first + second
+print(combinelist)
+
+
+# Q.30 imp
+
+lista = []
+numwant = int(input("How many number do you want add : ",))
+
+for i in range(numwant):
+    numberapp = int(input("Enater-Number {}:".format(i+1)))
+    lista.append(numberapp)
+
+print(lista)
+
+# Q.31
+
+liststudent = []
+numstudent = int(input("How many student do you want to add : "))
+
+for i in range(numstudent):
+    studentname = input("Enter a student name {}:".format(i+1))
+    liststudent.append(studentname)
+print(liststudent)
+
+
+
+# Q32. Create a List of Even Numbers (imp)
+
+om = []
+new = []
+
+num = int(input("How many number do want to enter?"))
+
+for i in range(0, num):
+    number = int(input("Enter number= "))
+    om.append(number)
+    if om[i] % 2 == 0:
+        new.append(om[i])
+
+print("Orignal List :", om)
+print("New List :",new)
+
+
+# Q.33
+
+first = [10, 20, 30]
+second = first
+second.append(40)
+
+print(first) # [10, 20, 30, 40]
+print(second) # [10, 20, 30, 40]
+print(first==second) # True
+
+
+# Q.34
+
+original = [2, 4, 6, 8]
+copyoforiginal = original.copy()
+print(id(original)==id(copyoforiginal)) # false
+
+
+# Q.35
+
+original1 = [[1, 2], [3, 4]]
+copied1 = original1.copy()
+
+copied1[0].append(5)
+copied1[1]=[7, 8]
+
+print(original1)
+print(copied1)
+
+
+# Q.36
+
+numbers = [10, 20, 40, 50]
+
+numbers.insert(2,30)
+print(numbers)
+
+
+# Q.37
+
+names = ["Riya", "Aman", "Karan"]
+name = input("Name : ")
+names.insert(0,name)
+print(names)
+
+
+# Q.38
+
+morning_batch = ["Aarav", "Riya", "Kabir"]
+evening_batch = ["Meera", "Dev"]
+
+morning_batch.extend(evening_batch)
+print(morning_batch)
+
+
+# Q.39
+
+list1 = []
+
+list1.extend([10, 20])
+list1.extend([30, 40, 50])
+
+print(list1)
+print(len(list1))
+
+
