@@ -324,3 +324,126 @@ print(list1)
 print(len(list1))
 
 
+# Q40
+
+numbers = [10, 20, 30, 40, 50]
+
+removed = numbers.pop()
+
+print("Updated list:", numbers)
+print("Removed value:", removed)
+
+
+# Q41
+
+numbers = [5, 10, 15, 20, 25, 30]
+
+index = int(input("Enter index to remove: "))
+
+removed = numbers.pop(index)
+
+print("Removed value:", removed)
+print("Updated list:", numbers)
+
+
+# Q42
+
+numbers = [10, 20, 30, 20, 40, 20]
+
+value = int(input("Enter value to remove: "))
+
+numbers.remove(value)
+
+print("Updated list:", numbers)
+
+
+# Q43
+
+numbers = [10, 20, 30, 40, 50, 60, 70]
+
+del numbers[1]
+del numbers[2:4]
+
+print("Final list:", numbers)
+
+
+# Q44
+
+subjects = ["Python", "Maths", "English", "Physics"]
+
+subjects.clear()
+
+print("Subjects:", subjects)
+print("Length:", len(subjects))
+
+
+# Q45
+
+numbers = [12, 25, 18, 25, 30, 25]
+
+num = int(input("Enter number to search: "))
+
+print("First occurrence index:", numbers.index(num))
+
+
+# Q46
+
+numbers = [2, 4, 2, 6, 2, 8, 4, 10]
+
+num = int(input("Enter number: "))
+
+count = numbers.count(num)
+
+print("{} occurs {} times.".format(num, count))
+
+
+# Q47
+
+numbers = [45, 12, 78, 23, 9, 56]
+
+numbers.sort()
+print("Ascending order:", numbers)
+
+numbers.sort(reverse=True)
+print("Descending order:", numbers)
+
+
+# Q48
+
+names = ["Rohan", "Aman", "Meera", "Karan", "Asha"]
+
+names.sort()
+
+print("Sorted names:", names)
+
+
+# Q49
+
+numbers = [10, 30, 20, 50, 40]
+
+print("Before reverse:", numbers)
+
+numbers.reverse()
+
+print("After reverse:", numbers)
+
+
+# Q50
+
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+
+print("First element:", matrix[0][0])
+
+matrix[0][0] = 10
+
+print("\nUpdated matrix:", matrix)
+
+print("\nMatrix elements:")
+
+for row in matrix:
+    for element in row:
+        print(element)
