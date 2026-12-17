@@ -1,3 +1,5 @@
+// Section 1
+
 // Q1
 
 console.log("Start");
@@ -47,3 +49,66 @@ function displayResult() {
 }
 
 displayResult();
+
+// Section 2
+
+// Q1
+
+let a = 10;
+let b = 20;
+let average = a + b / 2;
+console.log(average); // 20
+
+
+// Q2
+
+// Syntax Error: Mistake in writing code.
+// Example: console.log("Hello"
+
+// Runtime Error: Error while running code.
+// Example: console.log(x);
+
+// Logical Error: Code runs but gives wrong output.
+// Example: let sum = 10 - 5;
+
+
+// Q3
+
+// Syntax Error
+// console.log("Hello"
+
+// ReferenceError
+console.log(studentName);
+
+// Syntax Error: Missing closing bracket.
+// ReferenceError: studentName is not defined.
+
+
+// Q4
+
+// TypeError
+let value = null;
+value.toString();
+
+// RangeError
+let num = 10.567;
+console.log(num.toFixed(200));
+
+
+// Q5
+
+let numbers = [10, 20, 30, 40];
+
+// Wrong
+for (let i = 1; i < numbers.length; i++) {
+    console.log(numbers[i]);
+}
+
+// 20, 30, 40
+
+// Correct
+for (let i = 0; i < numbers.length; i++) {
+    console.log(numbers[i]);
+}
+
+// 10, 20, 30, 40
