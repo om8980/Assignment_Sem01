@@ -112,3 +112,55 @@ for (let i = 0; i < numbers.length; i++) {
 }
 
 // 10, 20, 30, 40
+
+
+// Section 3
+
+// Q1
+
+// Error Type: ReferenceError
+// Problem: discount is not defined.
+// Line Number: 9
+
+
+// Q2
+
+// We should read the full error message because it helps
+// us find and fix the mistake.
+//
+// Three important things:
+// 1. Error type
+// 2. Error description
+// 3. File name and line number
+
+
+// Q3
+
+console.log(username);
+
+// ReferenceError: username is not defined
+// Type: ReferenceError
+// Description: username is not defined
+// Location: script.js, line 1
+
+
+// Q4
+
+let user = null;
+console.log(user.name);
+
+// TypeError: Cannot read properties of null (reading 'name')
+// Type: TypeError
+// Problem: Trying to access a property of null.
+
+
+// Q5
+
+// Wrong
+console.log(studentAge);
+
+// ReferenceError: studentAge is not defined
+
+// Correct
+let studentAge = 18;
+console.log(studentAge);
