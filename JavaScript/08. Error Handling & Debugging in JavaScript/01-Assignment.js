@@ -164,3 +164,58 @@ console.log(studentAge);
 // Correct
 let studentAge = 18;
 console.log(studentAge);
+
+
+// Section 4
+
+// Q1
+
+try {
+    console.log(studentName);
+    console.log("This line will not run");
+} catch (error) {
+    console.log("Something went wrong");
+}
+
+console.log("Program continues");
+
+// Something went wrong
+// Program continues
+
+
+// Q3
+
+try {
+    console.log(username);
+} catch (error) {
+    console.log("Username is not defined");
+}
+
+
+// Q4
+
+try {
+    let a = null;
+    console.log(a.name);
+} catch (error) {
+    console.log(error.message)
+    console.log(error.name)
+    console.log(error.stack)
+}
+
+// Q5  nice
+
+try {
+    let result = parseInt("Hello");
+
+    if (isNaN(result)) {
+        throw new Error("Please enter a valid number");
+    }
+
+    console.log(result);
+
+} catch (error) {
+    console.log(error.message);
+}
+
+console.log("Program continues");
