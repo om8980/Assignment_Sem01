@@ -219,3 +219,68 @@ try {
 }
 
 console.log("Program continues");
+
+
+// Section 5
+
+// Q1
+
+function test() {
+    try {
+        return "From try";
+    } finally {
+        console.log("Finally runs");
+    }
+}
+
+console.log(test());
+
+// Finally runs
+// From try
+
+// Q2
+
+// Finally block is used to execute code whether an error occurs or not.
+// If return is used inside try, finally runs before the function returns.
+// If an error is re-thrown, finally still runs before the error moves to the outer catch.
+
+// Q3
+
+function test2() {
+    try {
+        return "Hello";
+    } finally {
+        console.log("Cleanup done");
+    }
+}
+test2();
+
+// Cleanup done
+
+// Q4
+
+try {
+  let num = "om"
+  
+  if(isNaN(num)) {
+    throw new Error ("Please write a number")
+  }
+
+} catch (error) {
+  console.log(error.message);
+  throw error
+
+} finally {
+  console.log("Done");
+}
+
+// Q5
+
+try {
+    console.log("Task started");
+    throw new Error("Task failed");
+} catch (error) {
+    console.log(error.message);
+} finally {
+    console.log("Task finished");
+}
