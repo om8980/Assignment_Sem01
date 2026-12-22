@@ -36,3 +36,93 @@
     };
     introduce();
 }
+
+// Section 2
+
+// Q1
+{
+    const add = (a, b) => {
+        console.log(a + b);
+    };
+    add(15, 25);
+}
+
+// Q2
+{
+    const multiply = (a, b) => {
+        console.log(a * b);
+    };
+    multiply(4, 5);
+}
+
+// Q3
+// const is used to declare the function.
+// Parameters are the inputs.
+// => is the arrow function symbol.
+// {} contains the function body.
+
+// Q4
+{
+    const subtract = (a, b) => {
+        console.log(a - b);
+    };
+    subtract(20, 10);
+}
+
+// Q5
+{
+    const sum = (a, b, c) => {
+        console.log(a + b + c);
+    };
+    sum(10, 20, 30);
+}
+
+
+// Section 3
+
+// Q1
+{
+    const square = num => {
+        console.log(num * num);
+    };
+    square(6);
+}
+
+// Q2
+{
+    const greet = name => {
+        console.log("Hello " + name);
+    };
+    greet("Rahul");
+}
+
+// Q3
+// Parentheses are optional for one parameter.
+// They are compulsory for zero or multiple parameters.
+
+// Q4
+{
+    const message = () => {
+        console.log("Learning JavaScript is fun!");
+    };
+    message();
+}
+
+// Q5
+{
+    const welcome = () => {
+        console.log("Welcome!");
+    };
+
+    const cube = num => {
+        return num * num * num;
+    };
+
+    const product = (a, b) => {
+        return a * b;
+    };
+
+    welcome();
+    console.log(cube(3));
+    console.log(product(4, 5));
+}
