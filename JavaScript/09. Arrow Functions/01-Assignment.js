@@ -126,3 +126,53 @@
     console.log(cube(3));
     console.log(product(4, 5));
 }
+
+
+// Section 4
+
+// Q1
+
+{
+    const multiply = (a, b) => {
+        return a * b;
+    };
+    console.log(multiply(7, 8));
+}
+
+// Q2
+
+{
+    const divide = (a, b) => {
+        return a / b;
+    };
+    console.log(divide(20, 5));
+}
+
+// Q3
+
+// return sends a value back from the function.
+// Without return inside {}, the function returns undefined.
+
+// Q4
+
+{
+    const square = num => {
+        return num * num;
+    };
+    console.log(square(5));
+}
+
+// Q5
+
+{
+    const checkMarks = marks => {
+        if (marks >= 40) {
+            return "Pass";
+        } else {
+            return "Fail";
+        }
+    };
+
+    console.log(checkMarks(75));
+}
+
